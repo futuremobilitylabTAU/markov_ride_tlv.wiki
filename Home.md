@@ -142,7 +142,7 @@
       </li>
       <li><strong>Supply/</strong> - Supply data
         <ul>
-          <li>path_with_kwh_all.csv - CSV file with all path and kWh data</li>
+          <li>path_with_kwh_all.csv - CSV file with all path kWh energy consumption for private cars</li>
         </ul>
       </li>
     </ul>
