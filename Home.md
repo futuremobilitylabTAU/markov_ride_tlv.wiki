@@ -37,14 +37,14 @@
               <li>sum_of_squared.csv - Sum of squared values for K-mean clustering</li>
             </ul>
           </li>
-          <li><strong>Demand_by_Time/</strong> - Demand data categorized by time
+          <li><strong>Demand_by_Time/</strong> - Demand data for Cars and AMoD categorized by time
             <ul>
               <li>Demand_by_Time.csv - CSV file with demand by time data</li>
             </ul>
           </li>
-          <li><strong>External_Val_Matrixs/</strong> - External validation matrices
+          <li><strong>External_Val_Matrixs/</strong> - External matrices for background flow
             <ul>
-              <li>(30 CSV files) - Various CSV files for external validation</li>
+              <li>(30 CSV files) - Various CSV files for external matrices  by 1 hour interval</li>
             </ul>
           </li>
         </ul>
