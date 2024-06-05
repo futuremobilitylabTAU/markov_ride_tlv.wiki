@@ -1,5 +1,5 @@
 <details>
-<summary>Optimizing_Mobility_with_Markovian_Model_for_AMoD/</summary>
+<summary>Data Folder</summary>
 <ul>
   <li><strong>Data/</strong> - Contains all the data used for the project
     <ul>
@@ -142,16 +142,10 @@
       </li>
       <li><strong>Supply/</strong> - Supply data
         <ul>
-          <li>path_with_kwh.csv - CSV file with path and kWh data</li>
           <li>path_with_kwh_all.csv - CSV file with all path and kWh data</li>
-          <li>path_with_kwh_small_model.csv - CSV file with small model path and kWh data</li>
         </ul>
       </li>
     </ul>
   </li>
-  <li>Scripts/ - Contains scripts used in the project</li>
-  <li>Simulation/ - Simulation data and scripts</li>
-  <li>Text/ - Textual data and documentation</li>
-  <li>data.csv - Main data file in the project</li>
 </ul>
 </details>
