@@ -25,16 +25,16 @@
               <li>requst_pm.json - PM request data in JSON format (4PM-9PM)</li>
             </ul>
           </li>
-          <li><strong>Cellular Demand/</strong> - Data on cellular demand
+          <li><strong>Cellular Demand/</strong> - Data on cellular demand (utilized for background flow)
             <ul>
-              <li>AvgDayHourlyTrips201819_1270_weekday_v1.csv - Average daily hourly trips</li>
-              <li>celullar_am_table_with_tlv_model_info.csv - Cellular AM table with TLV model info</li>
+              <li>AvgDayHourlyTrips201819_1270_weekday_v1.csv - Average daily hourly trips by O-D</li>
+              <li>celullar_am_table_with_tlv_model_info.csv - Average daily hourly trips by O-D with Tel Aviv Zones key</li>
             </ul>
           </li>
           <li><strong>Clustering/</strong> - Clustering data
             <ul>
-              <li>delta.csv - Delta values for clustering</li>
-              <li>sum_of_squared.csv - Sum of squared values for clustering</li>
+              <li>delta.csv - Delta of Sum of squared values for Kmean clustering</li>
+              <li>sum_of_squared.csv - Sum of squared values for K-mean clustering</li>
             </ul>
           </li>
           <li><strong>Demand_by_Time/</strong> - Demand data categorized by time
