@@ -72,7 +72,7 @@
               </li>
               <li><strong>Shape_file/</strong> - Shape files
                 <ul>
-                  <li>(14 files) - Various shape files used in the model</li>
+                  <li>(14 files) - shape with kmeans files used in the model</li>
                 </ul>
               </li>
               <li><strong>Transitions/</strong> - Transition data
@@ -98,7 +98,7 @@
               </li>
               <li><strong>Shape_file/</strong> - Shape files
                 <ul>
-                  <li>(14 files) - Various shape files used in the model</li>
+                  <li>(14 files) - shape with kmeans files used in the model</li>
                 </ul>
               </li>
               <li><strong>Transitions/</strong> - Transition data
@@ -123,7 +123,7 @@
               </li>
               <li><strong>Shape_file/</strong> - Shape files
                 <ul>
-                  <li>(14 files) - Various shape files used in the model</li>
+                  <li>(14 files) - shape with kmeans files used in the model</li>
                 </ul>
               </li>
               <li><strong>Transitions/</strong> - Transition data
