@@ -20,18 +20,10 @@
           </li>
           <li>Amod_schedule/
             <ul>
-              <li>r.json</li>
-              <li>requst_am.json</li>
               <li>requst_full_day.json</li>
+              <li>requst_am.json</li>
               <li>requst_op.json</li>
               <li>requst_pm.json</li>
-              <li>temp/
-                <ul>
-                  <li>full_requst_1.json</li>
-                  <li>requst.json</li>
-                  <li>requst_am.json</li>
-                </ul>
-              </li>
             </ul>
           </li>
           <li>Cellular Demand/
